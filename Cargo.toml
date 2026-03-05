@@ -38,7 +38,7 @@ ndarray = "0.17"
 
 # ML/AI
 tokenizers = { version = "0.22.2", default-features = false, features = ["onig"] }
-ort = { version = "2.0.0-rc.11", features = ["std"] }
+ort = { version = "2.0.0-rc.12", features = ["std"] }
 
 # Utilities
 xxhash-rust = { version = "0.8", features = ["xxh3"] }
